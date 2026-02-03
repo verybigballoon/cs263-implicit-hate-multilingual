@@ -7,6 +7,12 @@ name = "pypi"
 pandas = "*"
 numpy = "*"
 jupyter = "*"
+anthropic = "*"
+scikit-learn = "*"
+matplotlib = "*"
+seaborn = "*"
+tqdm = "*"
+python-dotenv = "*"
 
 [dev-packages]
 
